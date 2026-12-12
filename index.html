@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Discover Antipolo – City of Pilgrimage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="st.css.css">
+</head>
+<body>
+<nav><b>⛰️ Antipolo</b><a href="#spots">Spots</a><a href="#foods">Foods</a><a href="#info">Info</a><button class="tbtn" id="editph" hidden>📷 Edit photos</button><button class="tbtn" id="theme" aria-label="Toggle theme">🌓</button></nav>
+
+<header class="hero">
+  <div class="sun"></div><span class="cloud">☁️</span><span class="cloud b">☁️</span><span class="star" style="top:10%;left:12%">✦</span><span class="star" style="top:22%;right:14%;animation-delay:.8s">✧</span><span class="star" style="top:8%;right:34%;animation-delay:1.4s">✦</span>
+  <div class="in">
+    <span class="pill">Rizal Province · Philippines</span>
+    <h1>Discover <em>Antipolo</em></h1>
+    <p>The City of Pilgrimage: sunset hills, sacred churches, art in the forest and kasuy sweets to bring home.</p>
+    <div class="stats"><div><b>6</b><span>Top spots</span></div><div><b>5</b><span>Local treats</span></div><div><b>~1 hr</b><span>From Manila</span></div></div>
+  </div>
+  <svg class="hills" viewBox="0 0 800 150" preserveAspectRatio="none"><path d="M0 90 Q120 20 250 80 T520 60 T800 85 V150 H0Z" fill="#3a1d6e" stroke="#1d1230" stroke-width="3"/><path d="M0 125 Q150 70 300 115 T600 105 T800 120 V150 H0Z" fill="#16a085" stroke="#1d1230" stroke-width="3"/></svg>
+</header>
+<div class="marq"><div>⛪ Antipolo Cathedral ✦ 🎨 Pinto Art Museum ✦ 💧 Hinulugang Taktak ✦ 🌄 Cloud 9 ✦ 🥾 Boso-Boso Highlands ✦ 🥜 Kasuy ✦ 🍡 Suman ✦ 🥥 Kalamay ✦ ⛪ Antipolo Cathedral ✦ 🎨 Pinto Art Museum ✦ 💧 Hinulugang Taktak ✦ 🌄 Cloud 9 ✦ 🥾 Boso-Boso Highlands ✦ 🥜 Kasuy ✦ 🍡 Suman ✦ 🥥 Kalamay ✦ ⛪ Antipolo Cathedral ✦ 🎨 Pinto Art Museum ✦ 💧 Hinulugang Taktak ✦ 🌄 Cloud 9 ✦ 🥾 Boso-Boso Highlands ✦ 🥜 Kasuy ✦ 🍡 Suman ✦ 🥥 Kalamay ✦ ⛪ Antipolo Cathedral ✦ 🎨 Pinto Art Museum ✦ 💧 Hinulugang Taktak ✦ 🌄 Cloud 9 ✦ 🥾 Boso-Boso Highlands ✦ 🥜 Kasuy ✦ 🍡 Suman ✦ 🥥 Kalamay ✦ </div></div>
+
+<section class="rv" id="spots">
+  <div class="kick">01 · Explore</div>
+  <h2>Tourist <span>Spots</span></h2>
+  <p class="sub">Filter by mood, tap ♥ to save places to your trip, and tap “Details” to learn more.</p>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="rv" id="foods">
+  <div class="kick">02 · Taste</div>
+  <h2>Foods &amp; <span>Pasalubong</span></h2>
+  <p class="sub">Antipolo is famous for sweet, sticky and nutty treats.</p>
+  <div class="pasa">
+    <div class="picker"><div class="big" id="pe">🥜</div><h3 id="pn">What should I try?</h3><p id="pd">Let fate pick your next bite.</p><button id="roll">🎲 Surprise me</button></div>
+    <div class="foods" id="foods-list"></div>
+  </div>
+</section>
+
+<section class="rv" id="info">
+  <div class="kick">03 · Plan</div>
+  <h2>Know the <span>Place</span></h2>
+  <p class="sub">Quick facts before you go.</p>
+  <div class="facts">
+    <div class="fact"><div class="n">Rizal</div>Capital of the province</div>
+    <div class="fact"><div class="n">~1 hr</div>From Metro Manila (traffic permitting)</div>
+    <div class="fact"><div class="n">May</div>Peak pilgrimage month</div>
+    <div class="fact"><div class="n">Cool</div>Hillside breeze, especially evenings</div>
+  </div>
+  <ul class="tips">
+    <li><b>Best time:</b> Dry season (Nov–Apr) is great for viewpoints; May brings pilgrims and crowds.</li>
+    <li><b>Getting there:</b> Take Marcos Highway, Ortigas Ave. Extension or Sumulong Highway; jeepneys and UV Express also serve the city.</li>
+    <li><b>Patron:</b> Our Lady of Peace and Good Voyage (Birhen ng Antipolo).</li>
+    <li><b>Tip:</b> Go early on weekends and holidays, as roads to the hilltops get busy.</li>
+    <li><b>Check first:</b> Opening hours and fees change, so confirm before you travel.</li>
+  </ul>
+</section>
+
+<footer><b>⛰️ Antipolo</b>Made with ♥ for Antipolo travelers · Details are general guides, verify locally.</footer>
+
+<button class="trip" id="trip">🧳 My Trip (0)</button>
+<input type="file" id="pick" accept="image/*" hidden>
+<div class="hint" id="hint">📷 Photo mode: tap 📷 on a spot or food to replace its emoji with your photo.</div>
+<div class="modal" id="modal"><div class="box" id="box"></div></div>
+
+<script src="sc.js"></script>
+</body>
+</html>
